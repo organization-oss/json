@@ -21,7 +21,7 @@
   },
   "inbox": {
     "source": "chat",
-    "repository": "gardusi-gustavo/gardusi-gustavo",
+    "repository": "organization-oss/gardusi-gustavo",
     "unit": "one chat = one parent issue",
     "capture_anytime": true,
     "delete_after_capture": true

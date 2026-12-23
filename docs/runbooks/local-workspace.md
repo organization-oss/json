@@ -3,8 +3,8 @@
 Conventions for keeping the 43 public repositories of `gardusi-gustavo` on a single
 machine, addressed by prefix, with one credential per domain.
 
-The authoritative repository list is [repos.json](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/repos.json).
-The machine-readable form of this runbook is [workspace.json](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/workspace.json).
+The authoritative repository list is [repos.json](https://github.com/organization-oss/contract-json/blob/main/governance/repos.json).
+The machine-readable form of this runbook is [workspace.json](https://github.com/organization-oss/contract-json/blob/main/governance/workspace.json).
 
 ## Layout
 
@@ -142,7 +142,7 @@ clone can succeed while the first push fails.
 
 ## Related
 
-- [Repository bootstrap](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/repository-bootstrap.md)
-- [Workspace manifest](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/workspace.json)
-- [Repository inventory](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/repos.json)
-- [Workspace tool](https://github.com/gardusi-gustavo/contract-json/blob/main/scripts/workspace.py)
+- [Repository bootstrap](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/repository-bootstrap.md)
+- [Workspace manifest](https://github.com/organization-oss/contract-json/blob/main/governance/workspace.json)
+- [Repository inventory](https://github.com/organization-oss/contract-json/blob/main/governance/repos.json)
+- [Workspace tool](https://github.com/organization-oss/contract-json/blob/main/scripts/workspace.py)

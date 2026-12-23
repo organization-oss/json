@@ -82,6 +82,6 @@ migration is a credential swap, not a redesign.
 
 ## Related
 
-- [Identity and naming](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/identity-naming.md)
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
-- [Auth policy](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/auth.json)
+- [Identity and naming](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/identity-naming.md)
+- [Operating model](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/operating-model.md)
+- [Auth policy](https://github.com/organization-oss/contract-json/blob/main/governance/auth.json)

@@ -72,5 +72,5 @@ credential.
 
 ## Related
 
-- [Token matrix](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/token-matrix.md)
-- [Auth policy](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/auth.json)
+- [Token matrix](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/token-matrix.md)
+- [Auth policy](https://github.com/organization-oss/contract-json/blob/main/governance/auth.json)

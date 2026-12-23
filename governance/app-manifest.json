@@ -1,11 +1,11 @@
 {
   "name": "gardusi-gustavo-automation",
-  "url": "https://github.com/gardusi-gustavo/workflow-devops",
+  "url": "https://github.com/organization-oss/workflow-devops",
   "hook_attributes": {
-    "url": "https://github.com/gardusi-gustavo/workflow-devops",
+    "url": "https://github.com/organization-oss/workflow-devops",
     "active": false
   },
-  "redirect_url": "https://github.com/gardusi-gustavo/workflow-devops",
+  "redirect_url": "https://github.com/organization-oss/workflow-devops",
   "public": false,
   "default_permissions": {
     "contents": "write",

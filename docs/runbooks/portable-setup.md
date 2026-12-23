@@ -59,7 +59,7 @@ Run everything as the normal Termux user. Never run `proot-distro` as root.
 
    ```bash
    mkdir -p ~/github/{contract,dashboard,database,game,package,workflow,meta}
-   git clone https://github.com/gardusi-gustavo/contract-json ~/github/contract/contract-json
+   git clone https://github.com/organization-oss/contract-json ~/github/contract/contract-json
    cd ~/github/contract/contract-json
    python3 scripts/workspace.py init --root ~/github --expires <date>
    ```
@@ -123,5 +123,5 @@ longer than 30 minutes, fix the instructions rather than the device.
 
 ## Related
 
-- [Local workspace](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/local-workspace.md)
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
+- [Local workspace](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/local-workspace.md)
+- [Operating model](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/operating-model.md)

@@ -116,5 +116,5 @@ Labels are applied only when they already exist in the target repository;
 
 ## Related
 
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
-- [Operating budgets](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/operating.json)
+- [Operating model](https://github.com/organization-oss/contract-json/blob/main/docs/runbooks/operating-model.md)
+- [Operating budgets](https://github.com/organization-oss/contract-json/blob/main/governance/operating.json)
