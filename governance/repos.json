@@ -267,18 +267,6 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-md",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-md.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-md"
-    },
-    {
-      "group": "gardusi-gustavo",
       "name": "package-php",
       "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-php.git",
       "section": 2,
