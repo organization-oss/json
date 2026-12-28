@@ -19,6 +19,6 @@
     "enabled": false,
     "path": "/srv/backup/gitea-dumps-final/gitea-20261108T224647Z.7z",
     "sha256": "7b4ac8085db8734e879a9772b6201874f16ebbe3f8fc01d817151372626ed0ab",
-    "note": "Final local cold copy. The scheduled Gitea dump timers are disabled."
+    "note": "Final local cold copy. The timed Gitea dump timers are disabled."
   }
 }

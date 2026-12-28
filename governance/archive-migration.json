@@ -703,14 +703,14 @@
       "source_head": "d53e364e81bf61a29a460f15fafa93f677d9f5cc",
       "status": "deleted",
       "targets": [
-        "gardusi-gustavo/workflow-scheduled",
+        "gardusi-gustavo/workflow-timed",
         "gardusi-gustavo/database-news"
       ],
       "tracked_files": 48,
       "mapping": [
         {
           "from": "src/news/",
-          "target": "gardusi-gustavo/workflow-scheduled",
+          "target": "gardusi-gustavo/workflow-timed",
           "to": "tasks/news/"
         },
         {
@@ -721,21 +721,21 @@
       ],
       "dropped": [],
       "pending": [],
-      "reason": "Merged into workflow-scheduled tasks and database-news datasets; retired after bundle verification and restore drill."
+      "reason": "Merged into workflow-timed tasks and database-news datasets; retired after bundle verification and restore drill."
     },
     {
       "source": "gardusi-gustavo/workflow-stocks",
       "source_head": "e4d1f9d54af13f825d9804db93b76d767b844c19",
       "status": "deleted",
       "targets": [
-        "gardusi-gustavo/workflow-scheduled",
+        "gardusi-gustavo/workflow-timed",
         "gardusi-gustavo/database-stocks"
       ],
       "tracked_files": 48,
       "mapping": [
         {
           "from": "src/stocks/",
-          "target": "gardusi-gustavo/workflow-scheduled",
+          "target": "gardusi-gustavo/workflow-timed",
           "to": "tasks/stocks/"
         },
         {
@@ -746,21 +746,21 @@
       ],
       "dropped": [],
       "pending": [],
-      "reason": "Merged into workflow-scheduled tasks and database-stocks datasets; retired after bundle verification and restore drill."
+      "reason": "Merged into workflow-timed tasks and database-stocks datasets; retired after bundle verification and restore drill."
     },
     {
       "source": "gardusi-gustavo/workflow-lottery",
       "source_head": "15ac23d67bc6c0967da79782e72531fc6ec89dd0",
       "status": "deleted",
       "targets": [
-        "gardusi-gustavo/workflow-scheduled",
+        "gardusi-gustavo/workflow-timed",
         "gardusi-gustavo/database-lottery"
       ],
       "tracked_files": 48,
       "mapping": [
         {
           "from": "src/lottery/",
-          "target": "gardusi-gustavo/workflow-scheduled",
+          "target": "gardusi-gustavo/workflow-timed",
           "to": "tasks/lottery/"
         },
         {
@@ -771,7 +771,7 @@
       ],
       "dropped": [],
       "pending": [],
-      "reason": "Merged into workflow-scheduled tasks and database-lottery datasets; retired after bundle verification and restore drill."
+      "reason": "Merged into workflow-timed tasks and database-lottery datasets; retired after bundle verification and restore drill."
     },
     {
       "source": "gardusi-gustavo/database",

@@ -49,7 +49,7 @@
       "name": "workflows",
       "repos": [
         "gardusi-gustavo/workflow-event",
-        "gardusi-gustavo/workflow-scheduled",
+        "gardusi-gustavo/workflow-timed",
         "gardusi-gustavo/workflow-manual"
       ]
     },

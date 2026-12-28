@@ -15,7 +15,7 @@ The machine-readable form of this runbook is [workspace.json](https://github.com
 ├── database/     database-devops, database-lottery, database-news, database-stocks, database-wiki
 ├── game/         game-crosswords, game-logic-grid, game-sudoku
 ├── package/      package-cpp … package-zig (20 repositories)
-├── workflow/     workflow-event, workflow-manual, workflow-scheduled
+├── workflow/     workflow-event, workflow-manual, workflow-timed
 └── meta/         .github, gardusi-gustavo
 ```
 

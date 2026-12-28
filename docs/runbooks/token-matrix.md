@@ -1,6 +1,6 @@
 # Token matrix
 
-One operator account, two organization GitHub Apps, and no long-lived token with
+One operator account, one organization GitHub App, and no long-lived token with
 platform administration.
 
 The live state (which credential is registered, expiry, probe result) stays
@@ -24,8 +24,7 @@ outside the repository. Token values never appear in this repository.
 | --- | --- | --- | --- |
 | operator | `gh auth login` over HTTPS | temporary bootstrap/admin scopes | settings, rulesets, org setup |
 | operator daily | fine-grained PAT, org-scoped | read-heavy: metadata, contents, pull requests, issues, actions, checks, statuses, deployments, environments, pages, releases, rulesets, projects read; contents, pull requests, issues, workflows write | local opencode, issue/PR work |
-| `agent-reactive` | GitHub App | issues, contents, pull requests write; metadata read | event-driven issue/PR work |
-| `agent-scheduled` | GitHub App | issues, contents, pull requests write; metadata read | scheduled runs |
+| `master-of-the-moon` | GitHub App | issues, contents, pull requests write; metadata read | agent issue/PR work |
 | PR CI, release, Pages | `GITHUB_TOKEN` | declared per workflow | per repository |
 
 No token is shared between two bots or between personal and organization work.
@@ -36,14 +35,13 @@ No token is shared between two bots or between personal and organization work.
 | --- | --- | --- |
 | PR CI | contents: read | `GITHUB_TOKEN` |
 | Release and publish | contents: write, packages: write, id-token | `GITHUB_TOKEN` |
-| Reactive issue/PR work | issues, contents, pull requests write | `agent-reactive` |
-| Scheduled runs | issues, contents, pull requests write | `agent-scheduled` |
+| Agent issue/PR work | issues, contents, pull requests write | `master-of-the-moon` |
 | Interactive local work | read-heavy org-scoped fine-grained PAT | operator |
 | Backup | contents: read | operator |
 
-`agent-reactive` and `agent-scheduled` exist for one reason beyond permissions:
-pull requests opened with `GITHUB_TOKEN` do not trigger other workflows, so their
-CI never runs. App-authored pull requests do.
+`master-of-the-moon` exists for one reason beyond permissions: pull requests
+opened with `GITHUB_TOKEN` do not trigger other workflows, so their CI never
+runs. App-authored pull requests do.
 
 ## Repository selection
 
@@ -69,7 +67,7 @@ CI never runs. App-authored pull requests do.
 1. Use the GitHub UI for platform administration: repository settings, rulesets,
    app installations, and secrets.
 2. Keep personal repositories separate from organization credentials.
-3. Configure `agent-reactive` and `agent-scheduled` only on organization repos.
+3. Configure `master-of-the-moon` only on organization repos.
 4. Keep no PATs in Actions or repository files.
 5. Remove `Actions`, `Workflows`, and `Administration` from routine tokens; use
    the UI or a temporary bootstrap session for those operations.
