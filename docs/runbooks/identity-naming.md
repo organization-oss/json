@@ -27,7 +27,7 @@ Keep those axes separate:
 | --- | --- | --- |
 | `workflow-agent` | control plane | `intake.yml`, `generator.yml`, `reviewer.yml` |
 | `workflow-event` | event trigger | data ingestion |
-| `workflow-scheduled` | time trigger | cron jobs |
+| `workflow-timed` | time trigger | cron jobs |
 
 Recommended adjustment: rename `workflow-manual` to `workflow-agent`. It already
 holds the agent control plane, and GitHub redirects the old name, so existing

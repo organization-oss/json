@@ -447,15 +447,15 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "workflow-scheduled",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/workflow-scheduled.git",
+      "name": "workflow-timed",
+      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/workflow-timed.git",
       "section": 3,
       "visibility": "public",
       "platform": [
         "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/workflow-scheduled"
+      "github": "gardusi-gustavo/workflow-timed"
     },
     {
       "group": "gardusi-gustavo",

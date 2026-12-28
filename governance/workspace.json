@@ -82,7 +82,7 @@
       "repos": [
         "workflow-event",
         "workflow-manual",
-        "workflow-scheduled"
+        "workflow-timed"
       ]
     },
     {

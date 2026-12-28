@@ -19,7 +19,7 @@
           "type": "string",
           "enum": [
             "manual",
-            "scheduled"
+            "timed"
           ]
         }
       },
@@ -519,7 +519,7 @@
           "type": "string",
           "enum": [
             "manual",
-            "scheduled"
+            "timed"
           ]
         },
         "archive": {
