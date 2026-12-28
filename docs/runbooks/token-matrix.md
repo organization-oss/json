@@ -25,7 +25,7 @@ outside the repository. Token values never appear in this repository.
 | operator | `gh auth login` over HTTPS | temporary bootstrap/admin scopes | settings, rulesets, org setup |
 | operator daily | fine-grained PAT, org-scoped | read-heavy: metadata, contents, pull requests, issues, actions, checks, statuses, deployments, environments, pages, releases, rulesets, projects read; contents, pull requests, issues, workflows write | local opencode, issue/PR work |
 | `agent-reactive` | GitHub App | issues, contents, pull requests write; metadata read | event-driven issue/PR work |
-| `agent-scheduled` | GitHub App | issues, contents, workflows, pull requests write; metadata read | scheduled runs |
+| `agent-scheduled` | GitHub App | issues, contents, pull requests write; metadata read | scheduled runs |
 | PR CI, release, Pages | `GITHUB_TOKEN` | declared per workflow | per repository |
 
 No token is shared between two bots or between personal and organization work.
@@ -37,7 +37,7 @@ No token is shared between two bots or between personal and organization work.
 | PR CI | contents: read | `GITHUB_TOKEN` |
 | Release and publish | contents: write, packages: write, id-token | `GITHUB_TOKEN` |
 | Reactive issue/PR work | issues, contents, pull requests write | `agent-reactive` |
-| Scheduled runs | issues, contents, workflows, pull requests write | `agent-scheduled` |
+| Scheduled runs | issues, contents, pull requests write | `agent-scheduled` |
 | Interactive local work | read-heavy org-scoped fine-grained PAT | operator |
 | Backup | contents: read | operator |
 
