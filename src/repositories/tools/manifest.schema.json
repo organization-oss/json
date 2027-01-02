@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/organization-oss/json/main/src/repositories/toml/schema/manifest.schema.json",
+  "$id": "https://raw.githubusercontent.com/organization-oss/json/main/src/repositories/tools/manifest.schema.json",
   "title": "organization-oss manifest",
   "type": "object",
   "additionalProperties": false,
