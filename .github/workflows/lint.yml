@@ -4,5 +4,5 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: python3 -c "import json,pathlib; [json.loads(p.read_text()) for p in pathlib.Path('src').rglob('*.json')]"
