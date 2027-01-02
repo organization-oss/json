@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "sql",
-  "organization": "organization-oss",
+  "organization": "gardusi-gustavo",
   "layer": 1,
   "kind": "contract",
   "visibility": "public",

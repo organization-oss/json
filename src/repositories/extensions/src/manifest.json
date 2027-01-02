@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Organization OSS Extension",
   "version": "0.1.0",
-  "description": "Minimal extension scaffold for organization-oss browser helpers.",
+  "description": "Minimal extension scaffold for gardusi-gustavo browser helpers.",
   "action": {
     "default_title": "Export AI chat"
   },

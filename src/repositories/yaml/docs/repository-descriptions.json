@@ -32,5 +32,5 @@
   "stocks": "Async B3 market ingestor and visualizer.",
   "gardusi-gustavo": "Account profile: taxonomy, operating model, and repository map.",
   "private": "Operator-only vault for backups, raw notes, and drafts.",
-  "toml": "Central TOML manifests for organization-oss repository composition."
+  "toml": "Central TOML manifests for gardusi-gustavo repository composition."
 }

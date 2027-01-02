@@ -74,6 +74,6 @@ runs. App-authored pull requests do.
 
 ## Related
 
-- [Identity and naming](https://github.com/organization-oss/json/blob/main/docs/runbooks/identity-naming.md)
-- [Operating model](https://github.com/organization-oss/json/blob/main/docs/runbooks/operating-model.md)
-- [Auth policy](https://github.com/organization-oss/json/blob/main/governance/auth.json)
+- [Identity and naming](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/identity-naming.md)
+- [Operating model](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/operating-model.md)
+- [Auth policy](https://github.com/gardusi-gustavo/json/blob/main/governance/auth.json)

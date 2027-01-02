@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "package-lua",
-  "organization": "organization-oss",
+  "organization": "gardusi-gustavo",
   "layer": 1,
   "kind": "library",
   "visibility": "public",
