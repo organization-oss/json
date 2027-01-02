@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "repository": "organization-oss/javascript",
+  "repository": "organization-oss/kt",
   "status": "staged",
-  "bootstrapped_at": "2026-11-09T19:53:35Z",
+  "bootstrapped_at": "2026-11-29T00:00:00Z",
   "security": {
     "branch_protection": "main; PR required; 1 human approval; squash only; linear history; no force push; no deletion",
     "tag_protection": "v*",
     "secret_scanning": "github-native; enabled after mirror",
-    "dependabot": true,
+    "dependabot": false,
     "codeowners": "@gardusi-gustavo",
     "public_data_only": true
   },
