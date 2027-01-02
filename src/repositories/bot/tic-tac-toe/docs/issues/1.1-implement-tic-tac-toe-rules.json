@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Implement Tic-tac-toe rules",
+  "context": "The engine needs deterministic state, legal moves, and terminal outcomes.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement Tic-tac-toe state, actions, and rules.",
+    "expected_outcome": "The engine can start, validate moves, and report a winner.",
+    "acceptance_criteria": [
+      "State and actions are documented",
+      "Core rules have tests",
+      "No runtime network call is added"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Implement player and save endpoints",
+  "context": "Players need anonymous tokens and per-game JSONB saves.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add POST /v1/players and GET/PUT /v1/games/{game}/save.",
+    "expected_outcome": "A player can create an identity and persist a versioned save.",
+    "acceptance_criteria": [
+      "Tokens are bearer credentials",
+      "save writes are version-checked",
+      "responses use JSON"
+    ]
+  },
+  "attempts": []
+}

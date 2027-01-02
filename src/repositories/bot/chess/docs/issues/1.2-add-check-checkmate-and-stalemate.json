@@ -1,0 +1,18 @@
+{
+  "rank": "1.2",
+  "title": "Add check, checkmate, and stalemate",
+  "context": "Chess games need terminal state detection.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Detect check, checkmate, and stalemate.",
+    "expected_outcome": "The engine reports check and correct game outcomes.",
+    "acceptance_criteria": [
+      "Check detection is tested",
+      "checkmate and stalemate are distinguished"
+    ]
+  },
+  "attempts": []
+}

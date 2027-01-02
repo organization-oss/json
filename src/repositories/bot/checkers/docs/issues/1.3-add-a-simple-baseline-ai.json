@@ -1,0 +1,18 @@
+{
+  "rank": "1.3",
+  "title": "Add a simple baseline AI",
+  "context": "Checkers needs a deterministic opponent for solo play.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add a baseline AI selecting legal moves.",
+    "expected_outcome": "A player can play a full local game against the baseline bot.",
+    "acceptance_criteria": [
+      "AI only selects legal moves",
+      "determinism is tested with fixed seeds"
+    ]
+  },
+  "attempts": []
+}

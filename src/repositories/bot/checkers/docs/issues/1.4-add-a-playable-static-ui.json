@@ -1,0 +1,19 @@
+{
+  "rank": "1.4",
+  "title": "Add a playable static UI",
+  "context": "The scaffold has no usable checkers board UI.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Build a static play-and-forget checkers UI.",
+    "expected_outcome": "A player can complete a local game against the bot.",
+    "acceptance_criteria": [
+      "Board and capture states are visible",
+      "restart and game-over states work",
+      "no runtime network call is added"
+    ]
+  },
+  "attempts": []
+}

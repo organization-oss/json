@@ -1,0 +1,311 @@
+{
+  "version": "0.7.8",
+  "scripts": {
+    "agents.sync-agents": {
+      "path": "infra/scripts/agents/sync-agents.sh",
+      "sha256": "419f8163f53b56503701c8f76ddd1cde78fedd5ee2c48fe87ea56bee75e5a76c"
+    },
+    "check-layout": {
+      "path": "infra/scripts/check-layout.sh",
+      "sha256": "c5fe9c2a5339fd250e2655153dbfc895558e010e8c3b3a76da40749a7f1b0fc8"
+    },
+    "check-version": {
+      "path": "infra/scripts/check-version.sh",
+      "sha256": "7e58019b44d707f2800133892fb3d4fb071ffabf9cff4c5e4232554b1e7ee9e0"
+    },
+    "ci.check-size": {
+      "path": "infra/scripts/ci/check-size.sh",
+      "sha256": "7e02e90cb9875a9b6a9682001b7086e47ead0a781175ab4bc74a1716a92abd6c"
+    },
+    "ci.entrypoint": {
+      "path": "infra/scripts/ci/entrypoint.sh",
+      "sha256": "d23f17180cf493dc9ab40ec766e9af972894d10510cdfbf1382e419b99675833"
+    },
+    "ci.pr-size-check": {
+      "path": "infra/scripts/ci/pr-size-check.sh",
+      "sha256": "9870c97cc8cfef9bd5c967f7dc5a56913c06ef46036bbc2fae515667add5912b"
+    },
+    "ci.self-test": {
+      "path": "infra/scripts/ci/self-test.sh",
+      "sha256": "77a5563b1a6667a4f58be36b59ec67d03f6a69f88e694c7444cc053d01456fe4"
+    },
+    "ci.test-local-issues": {
+      "path": "infra/scripts/ci/test-local-issues.sh",
+      "sha256": "382e71d271df757a73553636b784aa7e4f0250b9e694a28a74fd2fbc904dd5b9"
+    },
+    "ci.test-publish-targets": {
+      "path": "infra/scripts/ci/test-publish-targets.sh",
+      "sha256": "6410bad34623b2d7cbab3844b58a41dd81304bf3ecebd4592d745bbcd650f068"
+    },
+    "ci.test-render": {
+      "path": "infra/scripts/ci/test-render.sh",
+      "sha256": "c6a00088b494e0f10ede85440cb035d420a5a316e58c77e5da891572c3292ee1"
+    },
+    "ci.test-repo-contract": {
+      "path": "infra/scripts/ci/test-repo-contract.sh",
+      "sha256": "54b78ba1878ad271ccea3e611542bafe7401f47992bad5a5a4de4eb5d8e3e537"
+    },
+    "ci.validate-coverage": {
+      "path": "infra/scripts/ci/validate-coverage.sh",
+      "sha256": "590061f5bec5352d4f869599e92146400d23e1775ee84f9b604e43a52b1c6750"
+    },
+    "ci.validate-files": {
+      "path": "infra/scripts/ci/validate-files.sh",
+      "sha256": "8c9055827ba0fff10fdc86a82fbf5caec774813682c9aa9d19864e8dc98ca140"
+    },
+    "ci.validate-labels": {
+      "path": "infra/scripts/ci/validate-labels.sh",
+      "sha256": "29ab1627285e22787558ad1975631a163cef900f2cb96e4fc65ee17dcc17eea9"
+    },
+    "ci.validate-local-issues": {
+      "path": "infra/scripts/ci/validate-local-issues.sh",
+      "sha256": "21f2a06d4bc3cc1c6a46c8d2c8f0636d4490d18a383d3a22cd1af7b2c3753f27"
+    },
+    "ci.validate-md-links": {
+      "path": "infra/scripts/ci/validate-md-links.sh",
+      "sha256": "a75857e1a38d8e07ae0c97555c359ae4b99179ab78522aacd598e9c1384bb40a"
+    },
+    "ci.validate-pr-count": {
+      "path": "infra/scripts/ci/validate-pr-count.sh",
+      "sha256": "b7d6812c5279d36ead8bb86d961ed711df74fd976607f9ea02283bbe4eeb72a0"
+    },
+    "ci.validate-pr-size": {
+      "path": "infra/scripts/ci/validate-pr-size.sh",
+      "sha256": "3c6a47414df576ed45da842d840fc19d3d51c1b00edf87fcc81d404563512bc9"
+    },
+    "ci.validate-publish-targets": {
+      "path": "infra/scripts/ci/validate-publish-targets.sh",
+      "sha256": "ef6afe43c4e203598374944dfa85c876b2c36bfdb215817129dcdb69c3f49ea5"
+    },
+    "ci.validate-repo-contract": {
+      "path": "infra/scripts/ci/validate-repo-contract.sh",
+      "sha256": "7f84e64ee3a37871d419d0b500a0ac9d4918d585469fff5751a4ec4a5574f8b0"
+    },
+    "ci.validate-repo": {
+      "path": "infra/scripts/ci/validate-repo.sh",
+      "sha256": "d77389c2714e9af41fb2dea2ec8cafeb639593b9b45f95d8a1766590541f42bf"
+    },
+    "ci.validate-risk": {
+      "path": "infra/scripts/ci/validate-risk.sh",
+      "sha256": "82b4a9ad567d88b62fbfa78a10c737fe2ea1a972a5174653fa5ae95e732c23fb"
+    },
+    "ci-entrypoint": {
+      "path": "infra/scripts/ci-entrypoint.sh",
+      "sha256": "385b405079a9a442b4c771447b86dc5b9f56eb85de7a2d6a0562cb91c380e1bc"
+    },
+    "ci-lint": {
+      "path": "infra/scripts/ci-lint.sh",
+      "sha256": "eee8e1da09d72ac33729b978f602aacb67abd3a14fc3c6723b6ba8ad80acc437"
+    },
+    "ci": {
+      "path": "infra/scripts/ci.sh",
+      "sha256": "d42867c3070fb87ea1903e78adad31787456a70e62ac58f03592ca3d5e14eb0a"
+    },
+    "release": {
+      "path": "infra/scripts/release.sh",
+      "sha256": "e6ff3f4090a22914a82c36eccfd9c203f95eb97951c2825e883b1096e0c14068"
+    },
+    "render-ci-profile": {
+      "path": "infra/scripts/render-ci-profile.sh",
+      "sha256": "0d94e70b2f362a8f525f9e84812dc9e217b74ee29b41a548167fb6035a0ab15a"
+    },
+    "render-hubs": {
+      "path": "infra/scripts/render-hubs.sh",
+      "sha256": "0c465d490c7c273973ba54b031e3c006cab29a0c61a45daea8ae67b55b327c81"
+    },
+    "retry": {
+      "path": "infra/scripts/retry.sh",
+      "sha256": "460db23434e3adb09fc70ca3ef21e3c7b88a0b6903cf635dfa88c8960b979bb0"
+    },
+    "ship-tag": {
+      "path": "infra/scripts/ship-tag.sh",
+      "sha256": "1990aaec099ffe8c2ba08fe1f35ac04dcc9b437ede1f1808fb12c85bdd39e819"
+    },
+    "vault.scan": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.classify": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.plan": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.reconcile": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.render": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.fetch": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.transform": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.verify": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.publish": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "vault.cleanup": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.preflight": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.lock": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.quiesce": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.dump": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.validate": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.manifest": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.archive": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.test": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.copy": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.verify_copy": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.publish_copy": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.reconcile": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.prune": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.status": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.resume": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.unlock": {
+      "path": "infra/scripts/workflow/step.sh",
+      "sha256": "117bb1e7621a3addc336a45bb59e44b1328557c88801dbaea71e2868eb9a2bea"
+    },
+    "backup.bundle-backup": {
+      "path": "infra/scripts/backup/bundle-backup.sh",
+      "sha256": "c905fd82b155bf76221bbdad4c531ad2165a4cd882a9c69022052188f2b0dab5"
+    },
+    "backup.bundle-manifest": {
+      "path": "infra/scripts/backup/bundle-manifest.py",
+      "sha256": "b0a41f49a1e1a619fffc3420eade8ef6ca1663fe6e9cdf506bdaf85fa66d592c"
+    },
+    "backup.bundle-verify": {
+      "path": "infra/scripts/backup/bundle-verify.sh",
+      "sha256": "b455d5d13b6c68d50d6d9dbe7ed2861a042d9de4c1f9d35fd325063f018e254f"
+    },
+    "backup.bundle-restore-test": {
+      "path": "infra/scripts/backup/bundle-restore-test.sh",
+      "sha256": "33b0e724225c4773022248f90f372180026074c4d5342fa427e2b04350e820f6"
+    },
+    "backup.bundle-all": {
+      "path": "infra/scripts/backup/bundle-all.sh",
+      "sha256": "7168456bbeb934c75379c46535d1efbcbf2e4bb133af24d026511c651d57f3e3"
+    },
+    "governance.check-profile": {
+      "path": "infra/scripts/governance/check-profile.sh",
+      "sha256": "ccd1a0d35428372dd69f79c009cdb323611e563f2abe46eda5c0dd7b93c89b2d"
+    },
+    "backup.bundle-mirror": {
+      "path": "infra/scripts/backup/bundle-mirror.sh",
+      "sha256": "e782c50a33fe519be00b7a1c75ec37ec728380d7f9dce4baf5e5af515395fb90"
+    },
+    "governance.reconcile-gitea-github": {
+      "path": "infra/scripts/governance/reconcile-gitea-github.py",
+      "sha256": "95cf0eba64b181583e57c2dbafd4e65dec42440b1800ff768a5b7b8daa22c6f1"
+    },
+    "governance.verify-gitea-archive": {
+      "path": "infra/scripts/governance/verify-gitea-archive.py",
+      "sha256": "e91fd38ff5804745097f2d93d0049cc0d0a3b6913edf67a3b470a38b33b2a908"
+    },
+    "governance.reconcile-github-bundles": {
+      "path": "infra/scripts/governance/reconcile-github-bundles.py",
+      "sha256": "3220fc3056ce84acaba04ec84a7283c848b0ce333ff86493c7c8cc7612e67728"
+    },
+    "governance.generate-progress": {
+      "path": "infra/scripts/governance/generate-progress.py",
+      "sha256": "be6cee8a46bc7b2f69bce29c1b3b40b994b60b03c50147835452734e42b71038"
+    }
+  },
+  "files": {
+    "hooks/commit-msg": {
+      "target": ".githooks/commit-msg",
+      "sha256": "01e87486b713532f0ba7f8c501fab730a05d7983369d2029dc61bad73e103d55"
+    },
+    "hooks/pre-push": {
+      "target": ".githooks/pre-push",
+      "sha256": "458ada81bc3a6ef6d93a1ab8a77951f40804c5be3e3a1d12d8f83518708fae44"
+    },
+    "hooks/pre-commit": {
+      "target": ".githooks/pre-commit",
+      "sha256": "40719d90f1c4a2fa930f337397cca739ac9d111d7bea2abab211bc61210fca44"
+    },
+    "scripts/pr-limit": {
+      "target": ".githooks/pr-limit",
+      "sha256": "741cf7e0c314a311792e215425c599d6c46cb08bf68d4824032cddc5a8ec6138"
+    },
+    "scripts/pr-size": {
+      "target": ".githooks/pr-size",
+      "sha256": "2234ee48e9935c46482a935f073d4c2ef527300929ca8293c9714b7e22055449"
+    },
+    "scripts/pr-size-check.sh": {
+      "target": ".githooks/pr-size-check.sh",
+      "sha256": "9870c97cc8cfef9bd5c967f7dc5a56913c06ef46036bbc2fae515667add5912b"
+    },
+    "scripts/install-hooks.sh": {
+      "target": "infra/scripts/git/install-hooks.sh",
+      "sha256": "8c44ce4c94af808dc442646828e3e3f587af00164f64e5798fd148d9cb55cf73"
+    },
+    "scripts/init-repo.sh": {
+      "target": "infra/scripts/git/init-repo.sh",
+      "sha256": "fb2d9e0bb7fc5733dda4fd103702eb16599cdf0723e9e7484b68bb22727158ae"
+    },
+    "bin/sb": {
+      "target": "bin/sb",
+      "sha256": "3f77df1110962f5d2e88b4b53a7a2be2b32522097f8cd70ede912e9e77b18b00"
+    }
+  }
+}

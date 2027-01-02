@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Implement legal move generation",
+  "context": "Chess needs a deterministic board representation and legal move generation.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement board state and legal move rules.",
+    "expected_outcome": "A game can generate legal moves for all pieces from any position.",
+    "acceptance_criteria": [
+      "Tests cover each piece",
+      "moves respect occupation and captures",
+      "state is documented"
+    ]
+  },
+  "attempts": []
+}

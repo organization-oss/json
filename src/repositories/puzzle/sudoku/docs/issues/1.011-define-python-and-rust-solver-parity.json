@@ -1,0 +1,29 @@
+{
+  "rank": "1.011",
+  "title": "Define Python and Rust solver parity",
+  "context": "Define how the Python solver and the Rust engine stay equivalent.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define Python and Rust solver parity",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "Fixtures are shared by both solvers.",
+      "Both produce the same solution for every fixture.",
+      "Both agree on valid, invalid, and ambiguous puzzles.",
+      "Disagreement fails CI.",
+      "The source of truth is documented.",
+      "Move fixtures to a shared directory.",
+      "Define the fixture schema.",
+      "Add the Rust parity test.",
+      "Run both in CI.",
+      "Document the rules.",
+      "Mutating a fixture fails parity.",
+      "Both reject a duplicate clue.",
+      "Both accept the same valid puzzle."
+    ]
+  },
+  "attempts": []
+}

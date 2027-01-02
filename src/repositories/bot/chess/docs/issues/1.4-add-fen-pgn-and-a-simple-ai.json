@@ -1,0 +1,18 @@
+{
+  "rank": "1.4",
+  "title": "Add FEN/PGN and a simple AI",
+  "context": "Chess positions need import/export and a baseline opponent.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add FEN/PGN parsing and a deterministic simple AI.",
+    "expected_outcome": "Players can load/save positions and play against a baseline AI.",
+    "acceptance_criteria": [
+      "FEN/PGN round-trip is tested",
+      "AI picks legal moves deterministically"
+    ]
+  },
+  "attempts": []
+}

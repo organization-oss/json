@@ -1,0 +1,19 @@
+{
+  "rank": "2.1",
+  "title": "Add a playable chess UI and accessibility",
+  "context": "The scaffold has no usable chess board UI.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Build a static chess UI with accessible controls.",
+    "expected_outcome": "A player can complete a local game with keyboard and mouse.",
+    "acceptance_criteria": [
+      "Board and move history are visible",
+      "keyboard navigation and labels work",
+      "empty/restart states exist"
+    ]
+  },
+  "attempts": []
+}

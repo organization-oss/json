@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Define board and capture rules",
+  "context": "Go needs a deterministic board model with liberties, stone placement, and capture removal.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement the core Go board state and legal placement rules.",
+    "expected_outcome": "A 9x9 board can place alternating stones and remove captured groups.",
+    "acceptance_criteria": [
+      "Board state and coordinates are documented",
+      "placements without liberties are rejected or resolved",
+      "tests cover simple captures"
+    ]
+  },
+  "attempts": []
+}

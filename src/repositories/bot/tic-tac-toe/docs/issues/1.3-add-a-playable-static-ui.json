@@ -1,0 +1,19 @@
+{
+  "rank": "1.3",
+  "title": "Add a playable static UI",
+  "context": "The scaffold has no usable board or input surface.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Build a static Tic-tac-toe board UI with pass-and-play and bot modes.",
+    "expected_outcome": "A player can complete a local game and see result state.",
+    "acceptance_criteria": [
+      "Board and controls work with mouse and keyboard",
+      "Ranked and practice modes are visible",
+      "No account or persistence layer is added"
+    ]
+  },
+  "attempts": []
+}

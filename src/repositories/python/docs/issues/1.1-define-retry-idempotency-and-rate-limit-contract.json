@@ -1,0 +1,22 @@
+{
+  "rank": "1.1",
+  "title": "Define retry, idempotency, and rate-limit contract",
+  "context": "Define how ETL jobs retry, avoid duplicate effects, and respect source limits.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define retry, idempotency, and rate-limit contract",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "Retries are bounded.",
+      "A duplicate load is safe.",
+      "Rate limits are respected.",
+      "Timeouts are configurable.",
+      "Failures are observable.",
+      "No unbounded retry loop exists."
+    ]
+  },
+  "attempts": []
+}

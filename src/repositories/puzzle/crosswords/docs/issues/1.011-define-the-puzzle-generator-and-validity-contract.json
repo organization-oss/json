@@ -1,0 +1,32 @@
+{
+  "rank": "1.011",
+  "title": "Define the puzzle generator and validity contract",
+  "context": "Define how Crosswords puzzles are generated, validated, and made reproducible.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define the puzzle generator and validity contract",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "A puzzle schema is documented and versioned.",
+      "A seed produces the same puzzle.",
+      "Invalid puzzles are rejected with a reason.",
+      "Uniqueness is defined and checked.",
+      "Difficulty buckets have measurable rules.",
+      "At least five fixtures cover valid and invalid cases.",
+      "The solver and generator use the same validity check.",
+      "Write the schema and invariants.",
+      "Define the seeded generator interface.",
+      "Implement the validator.",
+      "Add fixtures.",
+      "Document difficulty.",
+      "Same seed = same puzzle.",
+      "A duplicate entry is rejected.",
+      "A disconnected grid is rejected.",
+      "Fixtures pass in CI."
+    ]
+  },
+  "attempts": []
+}

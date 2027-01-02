@@ -1,0 +1,18 @@
+{
+  "rank": "2.1",
+  "title": "Document loading, permissions, and privacy",
+  "context": "Extension install and permissions need clear documentation.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document unpacked loading, activeTab, and local-only boundaries.",
+    "expected_outcome": "A user can audit permissions and install locally.",
+    "acceptance_criteria": [
+      "Docs list every permission and why it exists",
+      "privacy limits are explicit"
+    ]
+  },
+  "attempts": []
+}
