@@ -1,10 +1,10 @@
 # Agent contract
 
 Shared base:
-https://github.com/organization-oss/.github/blob/main/docs/agents-contract.md
+https://github.com/gardusi-gustavo/gardusi-gustavo/blob/main/docs/agents-contract.md
 
 Language rules:
-https://github.com/organization-oss/.github/blob/main/templates/languages/AGENTS.md
+https://github.com/gardusi-gustavo/gardusi-gustavo/blob/main/templates/languages/AGENTS.md
 
 ## Local rules
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "bookmarklets",
-  "organization": "organization-oss",
+  "organization": "gardusi-gustavo",
   "layer": 2,
   "kind": "scripts",
   "visibility": "public",

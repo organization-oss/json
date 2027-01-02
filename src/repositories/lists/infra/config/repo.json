@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "lists",
-  "organization": "organization-oss",
+  "organization": "gardusi-gustavo",
   "layer": 2,
   "kind": "application",
   "visibility": "public",

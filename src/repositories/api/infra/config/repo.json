@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "api",
-  "organization": "organization-oss",
+  "organization": "gardusi-gustavo",
   "layer": 2,
   "kind": "service",
   "visibility": "public",
