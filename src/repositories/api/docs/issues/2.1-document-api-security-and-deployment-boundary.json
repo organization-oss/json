@@ -1,0 +1,17 @@
+{
+  "rank": "2.1",
+  "title": "Document API security and deployment boundary",
+  "context": "The service needs clear local/rate-limit/backup boundaries.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document auth, CORS, rate limits, backups, and split deployment assets.",
+    "expected_outcome": "An operator can run the service locally and later on a cheap VPS.",
+    "acceptance_criteria": [
+      "Docs cover env vars, CORS origins, rate limits, and backup runbook"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,29 @@
+{
+  "rank": "1.2",
+  "title": "Adopt the game-kit contract for state, actions, and rules",
+  "context": "Implement the shared `game-kit` contract so Sudoku exposes one deterministic",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Adopt the game-kit contract for state, actions, and rules",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "`Cargo.toml` depends on a pinned `game-kit` version.",
+      "`State`, `Action`, and `Game` are implemented.",
+      "Illegal placements return `None` and never panic.",
+      "Replaying the same puzzle and moves produces identical state.",
+      "A conformance test covers initial state, legal actions, and apply.",
+      "The state can be exported for the solver.",
+      "Map Sudoku rules to the traits.",
+      "Add serialization.",
+      "Add the conformance test.",
+      "Document invariants in `docs/`.",
+      "Same puzzle + moves = same state hash.",
+      "A conflicting placement is rejected.",
+      "`cargo test` passes."
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Define the Guess Sequence data and generator contract",
+  "context": "The puzzle needs deterministic generation from bundled public data.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define the data schema and deterministic generator for Guess Sequence.",
+    "expected_outcome": "New puzzles can be generated and validated from bundled data.",
+    "acceptance_criteria": [
+      "Public data only; no images or secrets",
+      "Generation is seeded and validated",
+      "Schema and sample data are documented"
+    ]
+  },
+  "attempts": []
+}

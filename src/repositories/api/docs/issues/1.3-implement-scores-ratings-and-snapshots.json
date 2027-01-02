@@ -1,0 +1,19 @@
+{
+  "rank": "1.3",
+  "title": "Implement scores, ratings, and snapshots",
+  "context": "Leaderboard and ranked modes need score submission and snapshot reads.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add score idempotency, rating updates, and cached snapshots.",
+    "expected_outcome": "Scores update ratings and leaderboard reads serve cached snapshots.",
+    "acceptance_criteria": [
+      "Idempotency keys prevent duplicates",
+      "snapshot refresh is bounded",
+      "rate-limit 429 behavior is tested"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,29 @@
+{
+  "rank": "2.01",
+  "title": "Define word-list licensing and source policy",
+  "context": "Record which word lists and clue sources Crosswords may use, under what terms,",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define word-list licensing and source policy",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "Every source has an entry in `docs/data-sources.md`.",
+      "Redistribution is marked yes, no, or conditional.",
+      "Training use is marked yes, no, or conditional.",
+      "Attribution is rendered where required.",
+      "Unclear terms default to no redistribution.",
+      "A source can be disabled without breaking the build.",
+      "Inventory current and planned sources.",
+      "Record terms and limits.",
+      "Add the attribution surface.",
+      "Add a source check to CI.",
+      "A missing source row fails the check.",
+      "A disabled source degrades gracefully.",
+      "Attribution appears in the UI."
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,29 @@
+{
+  "rank": "1.011",
+  "title": "Define the clue and difficulty model",
+  "context": "Define how clues are generated and what makes a Logic Grid puzzle easy or hard.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define the clue and difficulty model",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "Every clue type is documented.",
+      "Difficulty is computed from a deterministic measure.",
+      "Buckets have numeric thresholds.",
+      "The solver reports the measure.",
+      "Generated puzzles land in the requested bucket or are regenerated.",
+      "Fixtures cover each bucket.",
+      "Define the measure.",
+      "Calibrate thresholds on fixtures.",
+      "Expose the measure from the solver.",
+      "Document the buckets.",
+      "The same puzzle gets the same difficulty.",
+      "A trivial puzzle and a hard puzzle land in different buckets.",
+      "Generation respects the requested bucket."
+    ]
+  },
+  "attempts": []
+}

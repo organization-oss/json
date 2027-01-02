@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Add solver/validator",
+  "context": "Puzzles need a deterministic validator or solver baseline.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement a validator and solver for Guess Sequence.",
+    "expected_outcome": "A generated puzzle is solvable and checked by tests.",
+    "acceptance_criteria": [
+      "Validator catches malformed puzzles",
+      "Solver produces a valid answer",
+      "Tests cover edge cases"
+    ]
+  },
+  "attempts": []
+}

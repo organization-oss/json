@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": "example-npm",
+  "organization": "templates",
+  "layer": 0,
+  "depends_on": [],
+  "consumers": [
+    "all repositories"
+  ],
+  "data_classification": "public",
+  "visibility": "public",
+  "publish": [
+    "npm"
+  ],
+  "dependencies": {}
+}

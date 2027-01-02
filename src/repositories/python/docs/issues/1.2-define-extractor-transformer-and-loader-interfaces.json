@@ -1,0 +1,21 @@
+{
+  "rank": "1.2",
+  "title": "Define extractor, transformer, and loader interfaces",
+  "context": "Define the three ETL stages and the data contract between them.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define extractor, transformer, and loader interfaces",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "Each stage has a documented interface.",
+      "Records are typed.",
+      "Partial failure is explicit.",
+      "A fixture can run through all three stages.",
+      "Breaking changes follow semver."
+    ]
+  },
+  "attempts": []
+}

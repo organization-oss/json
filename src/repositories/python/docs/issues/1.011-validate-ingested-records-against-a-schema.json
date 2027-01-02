@@ -1,0 +1,29 @@
+{
+  "rank": "1.011",
+  "title": "Validate ingested records against a schema",
+  "context": "Validate records before load and fail closed when the shape does not match.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Validate ingested records against a schema",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "Every loader target has a schema.",
+      "Invalid records fail before load.",
+      "The error names the field and record.",
+      "Strict mode is the default.",
+      "Fixtures cover valid and invalid cases.",
+      "A schema change is versioned.",
+      "Choose the schema format.",
+      "Add validation to the pipeline.",
+      "Add fixtures.",
+      "Document strict/lenient behavior.",
+      "A missing required field fails.",
+      "An unknown field follows the mode.",
+      "A valid fixture loads."
+    ]
+  },
+  "attempts": []
+}

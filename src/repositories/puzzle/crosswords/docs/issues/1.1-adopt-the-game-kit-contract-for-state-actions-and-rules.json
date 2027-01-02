@@ -1,0 +1,29 @@
+{
+  "rank": "1.1",
+  "title": "Adopt the game-kit contract for state, actions, and rules",
+  "context": "Implement the shared `game-kit` contract so Crosswords exposes one deterministic",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Adopt the game-kit contract for state, actions, and rules",
+    "expected_outcome": "Confirm the migrated scope and acceptance criteria.",
+    "acceptance_criteria": [
+      "`Cargo.toml` depends on a pinned `game-kit` version.",
+      "`State`, `Action`, and `Game` are implemented.",
+      "Illegal actions return `None` and never panic.",
+      "Replaying the same seed and actions produces identical state.",
+      "A conformance test covers initial state, legal actions, and apply.",
+      "No browser dependency is added to the core crate.",
+      "Map the Crosswords rules to the traits.",
+      "Add serialization.",
+      "Add the conformance test.",
+      "Document invariants in `docs/`.",
+      "Same seed + actions = same state hash.",
+      "Invalid action is rejected.",
+      "`cargo test` passes."
+    ]
+  },
+  "attempts": []
+}

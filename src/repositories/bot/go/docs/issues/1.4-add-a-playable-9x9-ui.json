@@ -1,0 +1,19 @@
+{
+  "rank": "1.4",
+  "title": "Add a playable 9x9 UI",
+  "context": "The scaffold has no playable interface for Go.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Build a static 9x9 hotseat UI.",
+    "expected_outcome": "Two local players can complete a game with board, captures, and pass controls.",
+    "acceptance_criteria": [
+      "Board and controls are usable with mouse and keyboard",
+      "captures and pass are visible",
+      "no runtime network call is added"
+    ]
+  },
+  "attempts": []
+}

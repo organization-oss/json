@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/organization-oss/toml/main/schema/manifest.schema.json",
+  "title": "organization-oss manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kind"],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": ["site", "service", "package"]
+    },
+    "lang": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9+#.-]+$"
+    },
+    "assembler": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repo", "commit", "file"],
+      "properties": {
+        "repo": { "$ref": "#/$defs/repo" },
+        "commit": { "$ref": "#/$defs/commit" },
+        "file": { "$ref": "#/$defs/path" }
+      }
+    },
+    "component": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/component" }
+    },
+    "tool": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/tool" }
+    }
+  },
+  "$defs": {
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+    },
+    "fileMap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["src", "dest"],
+      "properties": {
+        "src": { "$ref": "#/$defs/path" },
+        "dest": { "$ref": "#/$defs/path" }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "files"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9-]+$" },
+        "repo": { "$ref": "#/$defs/repo" },
+        "commit": { "$ref": "#/$defs/commit" },
+        "copy": { "const": true },
+        "files": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/fileMap" }
+        }
+      },
+      "anyOf": [
+        { "required": ["repo", "commit"] },
+        { "required": ["copy"] }
+      ]
+    },
+    "tool": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "repo", "commit", "file"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9-]+$" },
+        "repo": { "$ref": "#/$defs/repo" },
+        "commit": { "$ref": "#/$defs/commit" },
+        "file": { "$ref": "#/$defs/path" }
+      }
+    }
+  }
+}

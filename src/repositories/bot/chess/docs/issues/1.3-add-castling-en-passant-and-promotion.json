@@ -1,0 +1,17 @@
+{
+  "rank": "1.3",
+  "title": "Add castling, en passant, and promotion",
+  "context": "Special chess moves are required for complete rules.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement special move rules and promotion choices.",
+    "expected_outcome": "A full game supports special moves correctly.",
+    "acceptance_criteria": [
+      "Castling rights, en passant timing, and promotion are tested"
+    ]
+  },
+  "attempts": []
+}

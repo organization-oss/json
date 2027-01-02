@@ -1,0 +1,18 @@
+{
+  "rank": "1.2",
+  "title": "Add captures and kings",
+  "context": "Checkers depends on capture sequences and king promotion.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement captures, mandatory capture policy, and king movement.",
+    "expected_outcome": "A game handles capture chains and promotion correctly.",
+    "acceptance_criteria": [
+      "Capture rules and king promotion are tested",
+      "multi-jump behavior is documented"
+    ]
+  },
+  "attempts": []
+}

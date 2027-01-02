@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Build the minimal MV3 scaffold",
+  "context": "The extension repo needs a loadable base for future browser tools.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add manifest v3, background service worker, and content script placeholders.",
+    "expected_outcome": "The unpacked extension loads without errors.",
+    "acceptance_criteria": [
+      "Manifest is valid MV3",
+      "permissions are minimal",
+      "no remote code is loaded"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,17 @@
+{
+  "rank": "2.1",
+  "title": "Document manager compatibility and CSP notes",
+  "context": "Userscript behavior depends on the manager and page policies.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document Tampermonkey/Violentmonkey install and limitations.",
+    "expected_outcome": "A user can install and audit userscripts confidently.",
+    "acceptance_criteria": [
+      "Docs cover supported managers, @match rules, and locked-down laptop caveats"
+    ]
+  },
+  "attempts": []
+}

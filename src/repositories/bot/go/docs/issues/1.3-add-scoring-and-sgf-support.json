@@ -1,0 +1,18 @@
+{
+  "rank": "1.3",
+  "title": "Add scoring and SGF support",
+  "context": "Go games need territory scoring and portable game records.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement area/territory scoring and SGF import/export.",
+    "expected_outcome": "A finished game produces a score and an SGF record.",
+    "acceptance_criteria": [
+      "Scoring is deterministic for simple boards",
+      "SGF round-trip is tested"
+    ]
+  },
+  "attempts": []
+}

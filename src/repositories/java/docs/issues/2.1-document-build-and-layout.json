@@ -1,0 +1,18 @@
+{
+  "rank": "2.1",
+  "title": "Keep build options current",
+  "context": "Java supports Maven XML and two Gradle DSLs.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document src layout and all three build paths.",
+    "expected_outcome": "A contributor can build with Maven or either Gradle DSL.",
+    "acceptance_criteria": [
+      "README links docs/build.md",
+      "Commands are current"
+    ]
+  },
+  "attempts": []
+}

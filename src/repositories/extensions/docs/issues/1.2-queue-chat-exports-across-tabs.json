@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Queue chat exports across tabs",
+  "context": "An extension can coordinate multiple open chat tabs, unlike bookmarklets.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Design optional cross-tab export queue using background state.",
+    "expected_outcome": "Multiple active chats can be queued and saved locally.",
+    "acceptance_criteria": [
+      "Queue state stays local",
+      "no server upload",
+      "content scripts remain thin"
+    ]
+  },
+  "attempts": []
+}

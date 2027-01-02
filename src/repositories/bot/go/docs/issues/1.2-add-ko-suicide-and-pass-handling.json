@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Add ko, suicide, and pass handling",
+  "context": "Go needs the ko rule, suicide rule, pass, and game-end behavior.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add rule edge cases and terminal state handling.",
+    "expected_outcome": "Games can handle ko, suicide, consecutive passes, and end-of-game.",
+    "acceptance_criteria": [
+      "Ko and suicide rules are enforced",
+      "two consecutive passes end the game",
+      "tests cover each case"
+    ]
+  },
+  "attempts": []
+}

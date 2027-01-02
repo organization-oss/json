@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Connect Postgres and run migrations",
+  "context": "The API scaffold has no database connection or migration runner.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add pgx pool setup and startup migration execution.",
+    "expected_outcome": "The API can connect to Postgres and apply migrations idempotently.",
+    "acceptance_criteria": [
+      "Migration table is created",
+      "health remains up on DB failure reporting",
+      "pool limits are configured"
+    ]
+  },
+  "attempts": []
+}
